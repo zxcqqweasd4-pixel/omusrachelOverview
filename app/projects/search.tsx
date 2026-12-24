@@ -18,23 +18,31 @@ export default function ProjectSearch({
   );
 
   return (
-    <section className="mt-4">
-      <label className="block" htmlFor="project-search">
+    <section className="mt-8">
+      <label className="block font-semibold text-slate-800" htmlFor="project-search">
         Search projects
       </label>
       <input
-        className="mt-1 w-full max-w-sm rounded border px-3 py-2"
+        className="mt-2 w-full max-w-sm rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-900"
         id="project-search"
         onChange={(event) => setQuery(event.target.value)}
         type="search"
         value={query}
       />
       {filteredProjects.length > 0 ? (
-        <ul className="mt-4 list-disc space-y-2 pl-6">
+        <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filteredProjects.map((project) => (
-            <li key={project.slug}>
-              <Link className="underline" href={`/projects/${project.slug}`}>
-                {project.name}
+            <li
+              key={project.slug}
+              className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm"
+            >
+              <h2 className="text-xl font-bold text-slate-900">{project.name}</h2>
+              <p className="mt-3 leading-7 text-slate-600">{project.description}</p>
+              <Link
+                className="mt-5 inline-block font-semibold text-sky-700 underline decoration-sky-300 underline-offset-4"
+                href={`/projects/${project.slug}`}
+              >
+                View project
               </Link>
             </li>
           ))}
