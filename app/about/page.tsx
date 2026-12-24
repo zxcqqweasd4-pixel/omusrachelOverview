@@ -5,7 +5,7 @@ export default function AboutPage() {
         <h1 className="text-4xl font-bold tracking-tight text-slate-950">About</h1>
         <div className="mt-6 space-y-4 leading-7 text-slate-700">
           <p>
-            I am Rachel Jasmin Omus, a BSIT 3 student from Pooc Oriental,
+            I am Keicth Martin Alilin, a BSIT 3 student from Pooc Oriental,
             Tubigon, Bohol.
           </p>
           <p>

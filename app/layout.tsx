@@ -3,7 +3,7 @@ import Link from "next/link";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  title: "Rachel Jasmin Omus | Personal Site",
+  title: "Keicth Martin Alilin | Personal Site",
   description: "A personal site built with Next.js",
 };
 
@@ -18,7 +18,7 @@ export default function RootLayout({
         <nav className="border-b border-slate-200 bg-white">
           <div className="mx-auto flex max-w-5xl items-center gap-6 px-6 py-4">
             <span className="mr-auto font-bold text-slate-900">
-              Rachel Jasmin Omus
+              Keicth Martin Alilin
             </span>
             <Link
               href="/"
@@ -42,7 +42,7 @@ export default function RootLayout({
         </nav>
         {children}
         <footer className="mt-auto border-t border-slate-200 bg-white py-6 text-center text-sm text-slate-500">
-          &copy; 2026 Rachel Jasmin Omus
+          &copy; 2026 Keicth Martin Alilin
         </footer>
       </body>
     </html>

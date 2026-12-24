@@ -3,7 +3,7 @@ import { projects } from "@/lib/projects";
 import ProjectSearch from "./search";
 
 export const metadata: Metadata = {
-  title: "Projects | Rachel Jasmin Omus",
+  title: "Projects | Keicth Martin Alilin",
 };
 
 export default function ProjectsPage() {
